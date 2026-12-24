@@ -54,4 +54,8 @@ export const sfx = {
   talk() { tone(520 + Math.random() * 160, 0.09, 'triangle', 0.05); },
   cart() { tone(140, 0.1, 'triangle', 0.04, 0, 110); },
   win() { [523, 659, 784, 1047, 784, 1047, 1319].forEach((f, i) => tone(f, 0.7, 'triangle', 0.1, i * 0.18)); },
+  fanfare() {
+    [262, 392, 523, 659, 784, 1047].forEach((f, i) => tone(f, 1.4, 'triangle', 0.09, i * 0.16));
+    [523, 659, 784].forEach((f) => tone(f, 2.2, 'sine', 0.06, 1.05));
+  },
 };

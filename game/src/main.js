@@ -196,7 +196,7 @@ function interact() {
         toast('✦ Quest updated: relight the Windmill Beacon ✦');
       } else if (state.questStage === 6) {
         state.questStage = 7; updateObjective();
-        state.mode = 'win'; sfx.win();
+        state.mode = 'win'; sfx.win(); sfx.fanfare();
         burst(player.x, player.y - 60, '#ffd166', 60, 220);
         return;
       } else if (state.questStage >= 1 && state.questStage <= 5) {
