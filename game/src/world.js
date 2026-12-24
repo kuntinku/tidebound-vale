@@ -5,6 +5,7 @@
 export const WORLD_W = 3400;
 export const WORLD_H = 2500;
 export const TILE = 34;
+export const VALE_MOTTO = 'Five flames against the storm tide';
 
 export function mulberry(seed) {
   let a = seed >>> 0;

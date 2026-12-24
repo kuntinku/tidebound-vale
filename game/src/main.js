@@ -4,7 +4,7 @@
 // swimming, talk to the villagers, fight the slimes and wolves nesting by
 // each beacon, gather tide shards, and relight every flame.
 
-import { WORLD_W, WORLD_H, BEACONS, NPCS, shards, herbs, chests, terrainAt, TERRAIN, isWater, walkable, solidAt, mulberry } from './world.js';
+import { WORLD_W, WORLD_H, BEACONS, NPCS, shards, herbs, chests, terrainAt, TERRAIN, isWater, walkable, solidAt, mulberry, VALE_MOTTO } from './world.js';
 import { drawTerrain, drawPropLayer, drawHero, drawNpc, drawSlime, drawCart, drawChest, drawShard, drawSkyTint } from './render.js';
 import { drawHud, drawBigMap, drawTitle, drawWin } from './ui.js';
 import { startAudio, sfx } from './audio.js';
@@ -126,7 +126,7 @@ canvas.addEventListener('mousedown', () => {
 function beginQuest() {
   if (state.mode !== 'title') return;
   state.mode = 'play';
-  toast('✦ Speak with Elder Maren by the village well ✦');
+  toast(`✦ ${VALE_MOTTO} — speak with Elder Maren ✦`);
   sfx.beacon();
 }
 function jump() {
